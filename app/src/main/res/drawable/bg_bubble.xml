@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- bayangan kecil di bawah -->
+    <item android:top="2dp">
+        <shape android:shape="oval">
+            <solid android:color="#66000000" />
+        </shape>
+    </item>
+    <!-- badan: gradasi atas terang, bawah gelap -->
+    <item android:bottom="2dp">
+        <shape android:shape="oval">
+            <gradient android:type="linear" android:angle="270"
+                android:startColor="#FF49A94F" android:endColor="#FF1F5F25" />
+            <stroke android:width="2dp" android:color="#FF6FE39A" />
+        </shape>
+    </item>
+</layer-list>
